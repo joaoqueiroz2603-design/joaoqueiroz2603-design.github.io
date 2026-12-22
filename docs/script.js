@@ -33,10 +33,11 @@ const EN = {
   "tag.dados": "Production data",
   "tag.treinamento": "Training",
   "resume": "View full résumé",
-  "proj1.desc": "Full stack application built with the MERN stack, including user authentication, post creation, and image uploads. It demonstrates frontend–backend integration, as well as state management and data persistence.",
+  "proj.jotarte.desc": "Commission page for my illustrations (JOJO_HTML), in Portuguese and English. It shows prices in reais and US dollars, the terms of service, a gallery with an image viewer, and the order form.",
+  "proj.jotarte.tech": "HTML • CSS • JavaScript • Illustration",
   "proj2.desc": "Authentication interface built in React with form validation, user feedback, and state management. Focused on user experience and component organization.",
-  "proj3.desc": "My design portfolio, built on Readymag. It brings together a selection of my work, and I designed every part of it, from the visual identity to the navigation between pages.",
-  "proj3.tech": "Readymag • Visual identity • Web design",
+  "proj.jotafolio.desc": "My editorial and corporate design portfolio, in Portuguese and English. It has light and dark modes with a Figma-style grid and six case studies, from internal newsletters and presentations to social media posts and brand identities.",
+  "proj.jotafolio.tech": "HTML • CSS • JavaScript • Editorial design",
   "contact.text": "I'm based in Diadema, São Paulo, and open to new opportunities, projects, and collaborations. Want to talk? Just send me a message."
 };
 const TITLE_EN = "João Oliveira | Graphic & UX/UI Designer";

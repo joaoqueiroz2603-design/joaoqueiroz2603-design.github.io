@@ -9,7 +9,7 @@ Feito com HTML, CSS e JavaScript puros, sem bibliotecas.
 ## Seções
 - **Sobre**: quem sou, formação e ferramentas
 - **Experiência**: onde já trabalhei
-- **Projetos**: trabalhos em destaque, incluindo o [Jotafolio](https://readymag.website/u1011878626/6569316/2/)
+- **Projetos**: o [Jotafólio](https://joaoqueiroz2603-design.github.io/jotafolio/), meu portfólio de design ([código](https://github.com/joaoqueiroz2603-design/jotafolio)), e o [Jotarte](https://jotarte.joaoqueiroz2603.workers.dev/), minha página de comissões de ilustração ([código](https://github.com/joaoqueiroz2603-design/jotarte))
 - **Contato**: e-mail, LinkedIn, Behance e GitHub
 
 ## Como abrir no computador
