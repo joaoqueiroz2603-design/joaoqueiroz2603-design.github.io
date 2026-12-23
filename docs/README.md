@@ -7,8 +7,8 @@ Site pessoal de João Oliveira, designer gráfico e UX/UI, em português e ingl�
 Feito com HTML, CSS e JavaScript puros, sem bibliotecas.
 
 ## Seções
-- **Sobre**: quem sou, formação e ferramentas
-- **Experiência**: onde já trabalhei
+- **Sobre**: quem sou e ferramentas
+- **Experiência**: onde já trabalhei e, logo abaixo, a formação: Design Gráfico (Anhembi Morumbi), UX/UI Design (EBAC) e Administração (ETEC Lauro Gomes)
 - **Projetos**: o [Jotafólio](https://joaoqueiroz2603-design.github.io/jotafolio/), meu portfólio de design ([código](https://github.com/joaoqueiroz2603-design/jotafolio)), e o [Jotarte](https://jotarte.joaoqueiroz2603.workers.dev/), minha página de comissões de ilustração ([código](https://github.com/joaoqueiroz2603-design/jotarte))
 - **Contato**: e-mail, LinkedIn, Behance e GitHub
 
@@ -19,7 +19,7 @@ Dê dois cliques em `index.html`. Para editar, abra a pasta no VS Code (**File �
 | Arquivo | O que tem |
 |---|---|
 | `index.html` | Estrutura da página e textos em português |
-| `style.css` | Cores, fontes e espaçamentos (as cores ficam no topo, em `:root`) |
+| `style.css` | Cores, fontes, espaçamentos e o destaque ao passar o mouse (as cores ficam no topo, em `:root`) |
 | `script.js` | Botão PT/EN, menu que acompanha a rolagem e textos em inglês |
 | `img/` | Imagens dos projetos e ícone do site |
 | `curriculo/` | Currículo em PDF (português e inglês) |

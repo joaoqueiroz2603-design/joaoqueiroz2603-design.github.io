@@ -12,6 +12,7 @@
   --tag-bg: rgba(59, 130, 246, 0.2); /* fundo das etiquetas */
   --contact-heading: #cbd6f3;
   --contact-text: #99a1ae;
+  --card-hover: rgba(255, 255, 255, 0.05); /* cartão que aparece ao passar o mouse */
   --font-display: "Orbitron", sans-serif; /* fonte "tecnológica" */
   --font-body: "Lato", sans-serif;        /* fonte dos textos */
 }
@@ -216,6 +217,42 @@ section:last-child { margin-bottom: 0; }
 .project-tech { margin-top: 12px; font-size: 12px; line-height: 16px; color: var(--accent); }
 .project-links { margin-top: 12px; display: flex; gap: 16px; font-size: 12px; line-height: 16px; }
 
+/* Formação (dentro de Experiência): itens mais curtos, então ficam mais próximos */
+.edu-label { margin-top: 80px; }
+.edu-list .exp + .exp { margin-top: 48px; }
+
+/* ===== DESTAQUE AO PASSAR O MOUSE (experiência, formação e projetos) =====
+   Aparece um cartão translúcido atrás do item e ele cresce um pouco (2%).
+   O cartão fica 24px para fora do item, então o texto não sai do lugar.
+   Só acontece com mouse: no celular o destaque não fica "preso" depois do toque. */
+.exp, .project {
+  position: relative;
+  isolation: isolate;
+  transition: transform 0.5s ease-in-out;
+}
+.exp::before, .project::before {
+  content: "";
+  position: absolute;
+  inset: -24px;
+  z-index: -1;
+  border-radius: 8px;
+  background: var(--card-hover);
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+@media (hover: hover) and (pointer: fine) {
+  .exp:hover, .project:hover { transform: scale(1.02); }
+  .exp:hover::before, .project:hover::before { opacity: 1; }
+}
+/* Navegando pelo teclado (Tab), o projeto também ganha o destaque */
+.project:has(:focus-visible) { transform: scale(1.02); }
+.project:has(:focus-visible)::before { opacity: 1; }
+/* Quem pediu menos animação no sistema vê só o cartão, sem crescer */
+@media (prefers-reduced-motion: reduce) {
+  .exp:hover, .project:hover { transform: none; }
+  .project:has(:focus-visible) { transform: none; }
+}
+
 /* Contato */
 .contact-text { font-size: 14px; line-height: 20px; color: var(--contact-text); max-width: 448px; }
 .contact-list { margin-top: 32px; display: flex; flex-direction: column; gap: 16px; }
@@ -236,4 +273,5 @@ section:last-child { margin-bottom: 0; }
   .sidebar { position: static; height: auto; width: auto; padding: 48px 0; gap: 40px; }
   main { width: auto; max-width: none; padding-top: 0; }
   .project { flex-direction: column; gap: 16px; }
+  .exp::before, .project::before { inset: -16px -12px; } /* menos folga: cabe na margem de 24px da tela */
 }
